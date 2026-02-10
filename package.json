@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "npx tsx src/index.ts",
+    "start:force": "npx tsx src/index.ts --force",
     "build": "tsc",
     "typecheck": "tsc --noEmit"
   },
